@@ -22,7 +22,7 @@ public class HelloController {
 
 	@GetMapping(value = "/", produces = MediaType.TEXT_HTML_VALUE)
 	public String home() {
-		return PAGE.formatted("HelloService", "Welcome to The Project");
+		return PAGE.formatted("HelloService", "Welcome to The Demo Project Deployment!!");
 	}
 
 	@GetMapping(value = "/greet", produces = MediaType.TEXT_HTML_VALUE)
