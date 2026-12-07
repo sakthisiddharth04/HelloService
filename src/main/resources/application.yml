@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: HelloService
+
+# Eureka client is on the classpath (see pom.xml) but there is no Eureka server
+# for this mini project, so registration/fetching is switched off.
+# Set enabled: true (and point defaultZone at your server) when you have one.
+eureka:
+  client:
+    enabled: false
+    register-with-eureka: false
+    fetch-registry: false
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
